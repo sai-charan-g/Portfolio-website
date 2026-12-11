@@ -31,13 +31,16 @@ export default function Hero() {
           <div className="hero-metrics" aria-label="Quick profile highlights">
             <div className="hero-metric">
               <strong>Full Stack</strong>
-              <span>React, Next.js, Node.js</span>
+              <span>Next.js, React, FastAPI &amp; Node.js</span>
             </div>
             <div className="hero-metric">
-              <strong>AI / ML</strong>
-              <span>Medical imaging and model workflows</span>
+              <strong>AI / ML Systems</strong>
+              <span>Vision pipelines, VLMs &amp; multi-agent RCA</span>
             </div>
-            
+            <div className="hero-metric">
+              <strong>Observability &amp; Ops</strong>
+              <span>Telemetry triads &amp; SLA automation</span>
+            </div>
           </div>
         </div>
 

@@ -1,23 +1,23 @@
 const skillGroups = [
   {
     title: "Frontend",
-    items: ["React", "HTML", "CSS", "Tailwind"],
+    items: ["Next.js", "React", "React Native", "Tailwind CSS"],
   },
   {
-    title: "Backend",
-    items: ["Node.js", "Express"],
+    title: "Backend & APIs",
+    items: ["FastAPI", "Node.js", "Express", "PostgreSQL"],
   },
   {
     title: "AI / ML",
-    items: ["Python", "Machine Learning", "Deep Learning", "Computer Vision"],
+    items: ["Python", "YOLOv8", "LangGraph", "Gemini API"],
   },
   {
-    title: "Data & Database",
-    items: ["MongoDB", "Data Preprocessing", "Model Evaluation"],
+    title: "Observability & Data",
+    items: ["Prometheus", "OpenTelemetry", "MongoDB", "Deep Learning"],
   },
   {
-    title: "Tools",
-    items: ["Git", "Vercel", "Jupyter Notebook"],
+    title: "Automation & Tools",
+    items: ["Google Apps Script", "Git", "Vercel", "Jupyter Notebook"],
   },
 ];
 
